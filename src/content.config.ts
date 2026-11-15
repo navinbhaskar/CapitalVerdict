@@ -34,6 +34,7 @@ const blog = defineCollection({
         'emi-calculator',
         'new-or-used-car',
         'gold-etf-sgb-or-physical',
+        'emergency-fund-calculator',
         'income-tax-calculator',
         'hra-calculator',
         'ppf-calculator',

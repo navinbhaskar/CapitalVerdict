@@ -1,0 +1,83 @@
+---
+import ToolLayout from '@/layouts/ToolLayout.astro';
+import Icon from '@/components/layout/Icon.astro';
+import AssumptionsTable, { type AssumptionRow } from '@/components/tool/AssumptionsTable.astro';
+import EmergencyFundTool from '@/components/islands/EmergencyFundTool';
+import { t, type MessageKey } from '@/i18n/t';
+import { localizePath } from '@/i18n/routes';
+import { defaults } from '@/data';
+import { formatPercent } from '@/lib/formatTool';
+
+const locale = 'en';
+const ga = defaults.globalAssumptions;
+const inf = defaults.scenarioVariables.inflation;
+const row = (label: string, r: typeof ga.fdRate): AssumptionRow => ({
+  label,
+  value: r.value === null ? '' : formatPercent(r.value),
+  source: r.source,
+  date: r.effectiveDate,
+  verified: r.status === 'verified',
+});
+const rows: AssumptionRow[] = [
+  row(t(locale, 'emergency.a.savings'), ga.savingsRate),
+  row(t(locale, 'emergency.a.fd'), ga.fdRate),
+  {
+    label: t(locale, 'emergency.in.inflation'),
+    value: formatPercent(inf.values.base),
+    source: inf.source,
+    date: inf.effectiveDate,
+    verified: inf.status === 'verified',
+  },
+];
+
+const faqParams = {
+  savings: formatPercent(ga.savingsRate.value ?? 0),
+  fd: formatPercent(ga.fdRate.value ?? 0),
+};
+const FAQ = [1, 2, 3] as const;
+const faq = FAQ.map((n) => ({
+  q: t(locale, `emergency.faq.${n}.q` as MessageKey, faqParams),
+  a: t(locale, `emergency.faq.${n}.a` as MessageKey, faqParams),
+}));
+const related = [
+  { href: localizePath('/tools/sip-vs-ppf-vs-fd/', locale), label: t(locale, 'tool.saving.title') },
+  {
+    href: localizePath('/tools/term-plus-investing/', locale),
+    label: t(locale, 'tool.termPlan.title'),
+  },
+  {
+    href: localizePath('/tools/income-tax-calculator/', locale),
+    label: t(locale, 'tool.incomeTax.title'),
+  },
+];
+---
+
+<ToolLayout
+  locale={locale}
+  title={t(locale, 'tool.emergency.question')}
+  description={t(locale, 'emergency.metaDescription')}
+  related={related}
+  faq={faq}
+>
+  <EmergencyFundTool client:load locale={locale} />
+
+  <p slot="explanation">{t(locale, 'emergency.explanation')}</p>
+
+  <AssumptionsTable slot="assumptions" locale={locale} rows={rows} />
+
+  <div slot="faq" class="divide-y divide-line border-y border-line">
+    {faq.map((item) => (
+      <details class="group">
+        <summary class="flex min-h-11 cursor-pointer list-none items-center justify-between gap-4 py-2.5 font-medium text-ink">
+          {item.q}
+          <Icon
+            name="chevronDown"
+            size={18}
+            class="shrink-0 text-ink-muted transition-transform duration-(--duration-base) ease-out-quart group-open:rotate-180"
+          />
+        </summary>
+        <p class="max-w-(--container-prose) pb-3 text-sm">{item.a}</p>
+      </details>
+    ))}
+  </div>
+</ToolLayout>

@@ -37,6 +37,7 @@ export const TOOL_PATHS = {
   'emi-calculator': '/tools/emi-calculator/',
   'new-or-used-car': '/tools/new-or-used-car/',
   'gold-etf-sgb-or-physical': '/tools/gold-etf-sgb-or-physical/',
+  'emergency-fund-calculator': '/tools/emergency-fund-calculator/',
   'income-tax-calculator': '/tools/income-tax-calculator/',
   'hra-calculator': '/tools/hra-calculator/',
   'ppf-calculator': '/tools/ppf-calculator/',
