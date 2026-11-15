@@ -63,10 +63,12 @@ describe('validation', () => {
     expect(toPlanInput(form)).toBeNull();
   });
 
-  it('the FD comparison is optional, but needs both figures once started', () => {
+  it('the FD comparison starts at the bank rate and waits for its tax rate', () => {
     const form = planExampleForm();
-    expect(form.fdRate).toBeNull();
-    expect(invalidPlanFields({ ...form, fdRate: 0.07 })).toEqual(['fdTaxRate']);
+    // SBI's 1-year FD card rate, filled in but not blocking the answer.
+    expect(form.fdRate).toBe(0.0625);
+    expect(invalidPlanFields(form)).toEqual([]);
+    expect(invalidPlanFields({ ...form, fdRate: null, fdTaxRate: 0.3 })).toEqual(['fdRate']);
   });
 });
 

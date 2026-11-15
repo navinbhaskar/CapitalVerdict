@@ -41,7 +41,8 @@ describe('defaults', () => {
   });
 
   it('leave unverified values unset instead of guessing', () => {
-    expect(DEFAULT_ASSUMPTIONS.fdRate).toBeNull();
+    // SBI's 1-year FD card rate is verified; the home-loan rate is not yet.
+    expect(DEFAULT_ASSUMPTIONS.fdRate).toBe(0.0625);
     expect(DEFAULT_ASSUMPTIONS.homeLoanRate).toBeNull();
     expect(DEFAULT_ASSUMPTIONS.marginalTaxRate).toBeNull();
   });

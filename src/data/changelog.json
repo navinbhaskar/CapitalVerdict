@@ -1,6 +1,10 @@
 {
   "entries": [
     {
+      "date": "2026-11-15",
+      "change": "Set the bank deposit rates from State Bank of India's published rates: 6.25% a year for a 1-year fixed deposit (from 15 Dec 2025) and 2.50% for a savings account (from 15 June 2025). The FD rate now fills in as a starting value where tools compare with a fixed deposit; change it to your own bank's rate."
+    },
+    {
       "date": "2026-11-12",
       "change": "Verified CNG prices for Bengaluru and Chennai from their gas distributors, so both cities can now be chosen: Bengaluru ₹99.00 a kg from 1 Nov 2026 (GAIL Gas rate card) and Chennai ₹99.50 a kg from 7 Oct 2026 (Torrent Gas price data)."
     },

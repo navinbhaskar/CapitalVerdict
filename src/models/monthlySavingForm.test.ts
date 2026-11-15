@@ -12,11 +12,16 @@ import {
 } from './monthlySavingForm';
 
 describe('SIP vs PPF vs RD form', () => {
-  it('starts with the amount, RD rate and tax rate missing; PPF at the verified 7.1%', () => {
+  it('starts with the amount and tax rate missing; PPF at 7.1%, the RD at the bank rate', () => {
     expect(invalidMonthlySavingFields(MONTHLY_SAVING_START_FORM).sort()).toEqual(
-      ['monthly', 'rdRate', 'taxRate'].sort(),
+      ['monthly', 'taxRate'].sort(),
     );
-    expect(MONTHLY_SAVING_START_FORM).toMatchObject({ ppfRate: 0.071, years: 15, sipReturn: 0.1 });
+    expect(MONTHLY_SAVING_START_FORM).toMatchObject({
+      ppfRate: 0.071,
+      rdRate: 0.0625,
+      years: 15,
+      sipReturn: 0.1,
+    });
   });
 
   it('the monthly limit follows PPF: ₹42 to ₹12,500', () => {

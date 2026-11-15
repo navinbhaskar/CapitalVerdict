@@ -61,6 +61,8 @@ export const defaultsSchema = z.object({
     carLoanRate: dataRecord,
     homeLoanRate: dataRecord,
     fdRate: dataRecord,
+    /** A savings account's interest rate, for money kept to hand. */
+    savingsRate: dataRecord,
   }),
 });
 export type Defaults = z.infer<typeof defaultsSchema>;

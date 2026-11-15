@@ -120,7 +120,8 @@ export function requiredFields(form: PlanForm): PlanNumberKey[] {
     const [amount, year] = lumpKeys(s);
     if (form[amount] !== null || form[year] !== null) keys.push(amount, year);
   }
-  if (form.fdRate !== null || form.fdTaxRate !== null) keys.push('fdRate', 'fdTaxRate');
+  // The FD rate starts filled in; the comparison begins once the visitor gives its tax rate.
+  if (form.fdTaxRate !== null) keys.push('fdRate', 'fdTaxRate');
   return keys;
 }
 
@@ -238,7 +239,7 @@ export const planExampleForm = (shape: PlanShape = 'income'): PlanForm =>
       taxRate: 0,
       inflation: defaults.scenarioVariables.inflation.values.base,
       fundReturn: defaults.scenarioVariables.equityReturnNominal.values.base,
-      // The FD rate is not verified data, so the comparison starts empty.
+      // The FD rate starts at the verified bank rate; its tax rate is the visitor's own.
       fdRate: defaults.globalAssumptions.fdRate.value,
       fdTaxRate: null,
     },

@@ -477,3 +477,10 @@ A new tool at `/tools/emi-calculator/` (`src/models/emi.ts`), in the "Your home 
 | [ ] `gold.w.*`, `gold.chart.*`, `gold.col.kept`, `gold.checklist.*`, `gold.faq.1` to `.3`, `gold.a.*`, `page.methodology.gold.*`                          | Working, chart, monthly table, checklist, questions (figures from the data), assumptions, methodology |
 | [ ] Examples: ₹1 lakh, 8% gold price rise, 20% slab, 10% making, 5% buyback cut, 3% spread, 0.5% expense ratio, SGB issue ₹5,000 and today ₹10,000 a gram | Labelled "Example" in the inputs; no prices or costs are data                                         |
 | [ ] New icon: a gold bar                                                                                                                                  | Calculators menu, home page list, related tools                                                       |
+
+## Bank deposit rates (drafted 2026-11-15)
+
+| Key                                                                                                                                                                                      | Where it shows                                                  |
+| ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------- |
+| [ ] `fund.note.fdRate`, `plan.note.fdRate`: "Starts at SBI's 1-year FD rate; change it to your bank's. The FD comparison shows once you enter your tax rate below."                      | Lumpsum calculator and plan return tool, the FD rate field      |
+| [ ] The FD rate now starts at 6.25% (SBI's 1-year card rate) in the SIP vs PPF vs RD tool (as the RD rate), the plot vs FD vs fund tool, the lumpsum calculator and the plan return tool | Those tools' inputs; the source shows in each assumptions table |

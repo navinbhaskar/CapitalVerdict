@@ -13,10 +13,15 @@ import {
 describe('plot vs FD vs fund form', () => {
   it('starts with the visitor’s own figures and unverified rates missing', () => {
     expect(invalidPlotVsFields(PLOT_VS_START_FORM).sort()).toEqual(
-      ['fdRate', 'plotPrice', 'sellingCost', 'stampDuty', 'taxRate'].sort(),
+      ['plotPrice', 'sellingCost', 'stampDuty', 'taxRate'].sort(),
     );
-    // Scenario-table defaults: 5% plot growth, 10% fund return.
-    expect(PLOT_VS_START_FORM).toMatchObject({ plotGrowth: 0.05, fundReturn: 0.1, years: 10 });
+    // Scenario-table defaults: 5% plot growth, 10% fund return; FD at SBI's 1-year card rate.
+    expect(PLOT_VS_START_FORM).toMatchObject({
+      plotGrowth: 0.05,
+      fundReturn: 0.1,
+      years: 10,
+      fdRate: 0.0625,
+    });
   });
 
   it('the example matches the hand-checked case', () => {

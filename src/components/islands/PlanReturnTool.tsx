@@ -379,7 +379,7 @@ export default function PlanReturnTool({ locale }: Props) {
             </Group>
             <Group title={t(locale, 'plan.group.fd')}>
               {field('fdRate', { optional: true })}
-              {field('fdTaxRate', { optional: form.fdRate === null })}
+              {field('fdTaxRate', { optional: true })}
             </Group>
           </Refine>
         </section>
