@@ -39,9 +39,9 @@ describe('one car example everywhere', () => {
       base: { ...live.base, energyPrice: 0 },
       alternative: { ...live.alternative, energyPrice: 0 },
     });
+    // Both prices are the dated ones the guides name, not today's.
     expect(cngCase.base.energyPrice).toBe(GUIDE_CNG_PRICES.petrol);
-    // The guides' CNG price is still the distributor's current one.
-    expect(cngCase.alternative.energyPrice).toBe(verifiedFuelPrices('lucknow')!.cng);
+    expect(cngCase.alternative.energyPrice).toBe(GUIDE_CNG_PRICES.cng);
   });
 
   it('the tool starts with the same cars, distance and premium as the home page', () => {

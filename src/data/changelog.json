@@ -1,6 +1,10 @@
 {
   "entries": [
     {
+      "date": "2026-12-08",
+      "change": "Monthly price check. Petrol unchanged except Lucknow, ₹101.89 to ₹102.23 a litre. CNG up in seven cities, each from its gas distributor: Lucknow ₹107 to ₹110 (22 Nov), Mumbai ₹89 to ₹91.50 (15 Nov), Pune ₹97.75 to ₹99 (12 Nov), Hyderabad ₹115 to ₹116.50 (16 Nov), Chennai ₹99.50 to ₹101.50 (29 Nov), Kolkata ₹103 to ₹105 (1 Dec) and Ahmedabad ₹98.47 to ₹100.77 (5 Nov). Delhi CNG unchanged at ₹86.98. Bengaluru CNG stays at ₹99 from its last check on 12 Nov: GAIL Gas's rate card could not be read today. SBI's FD (6.25%) and savings (2.50%) rates unchanged."
+    },
+    {
       "date": "2026-11-15",
       "change": "Set the bank deposit rates from State Bank of India's published rates: 6.25% a year for a 1-year fixed deposit (from 15 Dec 2025) and 2.50% for a savings account (from 15 June 2025). The FD rate now fills in as a starting value where tools compare with a fixed deposit; change it to your own bank's rate."
     },

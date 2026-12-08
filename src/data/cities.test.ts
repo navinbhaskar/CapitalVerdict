@@ -25,14 +25,14 @@ describe('cities offered', () => {
   });
 
   it('Bengaluru and Chennai carry the CNG prices from their distributors', () => {
-    // GAIL Gas from 1 Nov 2026; Torrent Gas from 7 Oct 2026.
+    // GAIL Gas from 1 Nov 2026; Torrent Gas from 29 Nov 2026.
     expect(verifiedFuelPrices('bengaluru')).toEqual({ petrol: 111.68, cng: 99 });
-    expect(verifiedFuelPrices('chennai')).toEqual({ petrol: 107.76, cng: 99.5 });
+    expect(verifiedFuelPrices('chennai')).toEqual({ petrol: 107.76, cng: 101.5 });
   });
 
   it('the metros carry the prices from their sources', () => {
-    expect(verifiedFuelPrices('mumbai')).toEqual({ petrol: 111.21, cng: 89 });
-    expect(verifiedFuelPrices('hyderabad')).toEqual({ petrol: 116.15, cng: 115 });
+    expect(verifiedFuelPrices('mumbai')).toEqual({ petrol: 111.21, cng: 91.5 });
+    expect(verifiedFuelPrices('hyderabad')).toEqual({ petrol: 116.15, cng: 116.5 });
   });
 
   it('a state without a tariff or solar data falls back to the visitor entering them', () => {

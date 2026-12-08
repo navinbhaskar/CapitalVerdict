@@ -77,7 +77,7 @@
       "source": "State Bank of India, card rate for retail domestic term deposits below ₹3 crore, general public, tenor 1 year to less than 2 years: 6.25% a year, w.e.f. 15 December 2025 (sbi.bank.in, Interest Rates > Retail Domestic Term Deposits, last updated 19 October 2026). SBI is India's largest bank; other banks pay more or less, and senior citizens get 0.50% more at SBI. Interest is taxed at your slab rate. Change it to your own bank's rate.",
       "effectiveDate": "2025-12-15",
       "status": "verified",
-      "checkedDate": "2026-11-15"
+      "checkedDate": "2026-12-08"
     },
     "savingsRate": {
       "value": 0.025,
@@ -85,7 +85,7 @@
       "source": "State Bank of India, interest on savings bank deposits: 2.50% a year across all account balances, w.e.f. 15 June 2025 (sbi.bank.in, Interest Rates > Savings Bank Deposits). Other banks pay more or less. Change it to your own bank's rate.",
       "effectiveDate": "2025-06-15",
       "status": "verified",
-      "checkedDate": "2026-11-15"
+      "checkedDate": "2026-12-08"
     }
   }
 }

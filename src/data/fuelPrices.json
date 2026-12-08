@@ -9,35 +9,35 @@
         "source": "Delhi retail price on 2 Nov 2026: ₹102.12 a litre in Goodreturns (goodreturns.in/petrol-price-in-new-delhi.html) and Punjab Kesari and Asianet Newsable city-wise reports of 2 Nov 2026. Indian Oil publishes city prices only by SMS and its app. Changes daily at 6 am; check at your pump.",
         "effectiveDate": "2026-11-02",
         "status": "verified",
-        "checkedDate": "2026-11-02"
+        "checkedDate": "2026-12-08"
       },
       "cng": {
         "value": 86.98,
         "unit": "₹/kg",
-        "source": "Indraprastha Gas Limited (IGL), the city gas distributor for Delhi: raised to ₹86.98/kg from ₹83.09 with effect from 6 am on 29 Aug 2026 (PTI report, 29 Aug 2026, dtnext.in). Still ₹86.98 on 23 Oct 2026 per Goodreturns. IGL's own price page still shows its April 2023 notice. Re-checked on 2 Nov 2026: unchanged.",
+        "source": "Indraprastha Gas Limited (IGL), the city gas distributor for Delhi, CNG/PNG prices page (iglonline.net/cng-png-prices): NCT of Delhi Rs. 86.98 per kg, in its table of CNG retail prices w.e.f. 6 am of 19 Nov 2026. Unchanged in Delhi since 29 Aug 2026, when it rose from ₹83.09.",
         "effectiveDate": "2026-08-29",
         "status": "verified",
-        "checkedDate": "2026-11-02"
+        "checkedDate": "2026-12-08"
       }
     },
     {
       "id": "lucknow",
       "state": "UP",
       "petrol": {
-        "value": 101.89,
+        "value": 102.23,
         "unit": "₹/L",
-        "source": "Lucknow retail price on 2 Nov 2026: ₹101.89 a litre in Goodreturns (goodreturns.in/petrol-price-in-lucknow.html) and Punjab Kesari's city-wise report of 2 Nov 2026. Indian Oil publishes city prices only by SMS and its app. Changes daily at 6 am; check at your pump.",
-        "effectiveDate": "2026-11-02",
+        "source": "Lucknow retail price on 8 Dec 2026: ₹102.23 a litre in Goodreturns (goodreturns.in/petrol-price-in-lucknow.html), the same every day from 1 Dec, and CarDekho's Lucknow page (8 Dec 2026). Up from ₹101.89 on 2 Nov. Indian Oil publishes city prices only by SMS and its app. Changes daily at 6 am; check at your pump.",
+        "effectiveDate": "2026-12-01",
         "status": "verified",
-        "checkedDate": "2026-11-02"
+        "checkedDate": "2026-12-08"
       },
       "cng": {
-        "value": 107,
+        "value": 110,
         "unit": "₹/kg",
-        "source": "Green Gas Limited, the city gas distributor for Lucknow (gglonline.net/cng-price): Rs 107.00/kg w.e.f. 6:00 hrs 03.10.2026. Re-checked on 2 Nov 2026: unchanged.",
-        "effectiveDate": "2026-10-03",
+        "source": "Green Gas Limited, the city gas distributor for Lucknow (gglonline.net/cng-price): Lucknow Rs. 110.00/kg, all prices w.e.f. 6:00 hrs 22.11.2026. Up from ₹107.00 (from 03.10.2026).",
+        "effectiveDate": "2026-11-22",
         "status": "verified",
-        "checkedDate": "2026-11-02"
+        "checkedDate": "2026-12-08"
       }
     },
     {
@@ -157,15 +157,15 @@
         "source": "Mumbai retail price on 2 Nov 2026: ₹111.21 a litre in Goodreturns (goodreturns.in/petrol-price-in-mumbai.html) and Punjab Kesari and Asianet Newsable city-wise reports of 2 Nov 2026. Indian Oil publishes city prices only by SMS and its app. Changes daily at 6 am; check at your pump.",
         "effectiveDate": "2026-11-02",
         "status": "verified",
-        "checkedDate": "2026-11-02"
+        "checkedDate": "2026-12-08"
       },
       "cng": {
-        "value": 89,
+        "value": 91.5,
         "unit": "₹/kg",
-        "source": "Mahanagar Gas Limited (MGL), the city gas distributor for Mumbai: raised by ₹1 to ₹89/kg from 1 Oct 2026 (Lokmat Times report of the MGL revision, 1 Oct 2026), after ₹88 from 1 Sep 2026 (PSU Connect report of MGL's notice). Still ₹89 on 28 Oct 2026 per Goodreturns. MGL's own site could not be read. Re-checked on 2 Nov 2026: unchanged.",
-        "effectiveDate": "2026-10-01",
+        "source": "Mahanagar Gas Limited (MGL), the city gas distributor for Mumbai, home page and CNG rate card (mahanagargas.com): \"Revised rates as on 15th November 2026 | CNG (₹ 91.50/ per kg)\". Up from ₹89 (from 1 Oct 2026).",
+        "effectiveDate": "2026-11-15",
         "status": "verified",
-        "checkedDate": "2026-11-02"
+        "checkedDate": "2026-12-08"
       }
     },
     {
@@ -177,15 +177,15 @@
         "source": "Pune retail price on 2 Nov 2026: ₹111.90 a litre in Goodreturns (goodreturns.in/petrol-price-in-pune.html) and CarDekho's Pune page (2 Nov 2026). Indian Oil publishes city prices only by SMS and its app. Changes daily at 6 am; check at your pump.",
         "effectiveDate": "2026-11-02",
         "status": "verified",
-        "checkedDate": "2026-11-02"
+        "checkedDate": "2026-12-08"
       },
       "cng": {
-        "value": 97.75,
+        "value": 99,
         "unit": "₹/kg",
-        "source": "Maharashtra Natural Gas Limited (MNGL), the city gas distributor for Pune, CNG rate card (mngl.in/cng/rate-card): Pune GA ₹97.75 per kg, inclusive of all taxes, revised w.e.f. midnight of 1 Sep 2026. Some price sites show ₹100.50; the distributor's own rate card is used. Re-checked on 2 Nov 2026: unchanged.",
-        "effectiveDate": "2026-09-01",
+        "source": "MNGL (India) Limited, the city gas distributor for Pune, CNG rate card (mngl.in/cng/rate-card): Pune GA Rs. 99.00 per kg, inclusive of all taxes, revision w.e.f. midnight of 12 Nov 2026. Up from ₹97.75 (from 1 Sep 2026).",
+        "effectiveDate": "2026-11-12",
         "status": "verified",
-        "checkedDate": "2026-11-02"
+        "checkedDate": "2026-12-08"
       }
     },
     {
@@ -194,9 +194,10 @@
       "petrol": {
         "value": 111.68,
         "unit": "₹/L",
-        "source": "Bengaluru retail price on 28 Oct 2026: ₹111.68 a litre in the Goodreturns city page, 28 Oct 2026 (goodreturns.in/petrol-price-in-bangalore.html) and HDFC Sky's 28 Oct 2026 city-wise report (hdfcsky.com). Indian Oil publishes city prices only by SMS and its app. Changes daily at 6 am; check at your pump.",
+        "source": "Bengaluru retail price: ₹111.68 a litre on every day from 25 Nov to 7 Dec 2026 in Goodreturns (goodreturns.in/petrol-price-in-bangalore.html) and CarDekho's Bangalore page, apart from single days at ₹110.82 (1 Dec at Goodreturns, 2 Dec at CarDekho, and 8 Dec at Goodreturns). Indian Oil publishes city prices only by SMS and its app. Changes daily at 6 am; check at your pump.",
         "effectiveDate": "2026-10-28",
-        "status": "verified"
+        "status": "verified",
+        "checkedDate": "2026-12-08"
       },
       "cng": {
         "value": 99,
@@ -216,15 +217,15 @@
         "source": "Hyderabad retail price on 2 Nov 2026: ₹116.15 a litre in Goodreturns (goodreturns.in/petrol-price-in-hyderabad.html) and CarDekho's Hyderabad page (2 Nov 2026). Indian Oil publishes city prices only by SMS and its app. Changes daily at 6 am; check at your pump.",
         "effectiveDate": "2026-11-02",
         "status": "verified",
-        "checkedDate": "2026-11-02"
+        "checkedDate": "2026-12-08"
       },
       "cng": {
-        "value": 115,
+        "value": 116.5,
         "unit": "₹/kg",
-        "source": "Bhagyanagar Gas Limited, the city gas distributor for Hyderabad, price tag (bglgas.com/price-tag): CNG Hyderabad ₹115.00 per kg, inclusive of taxes, effective 02.11.2026 (up from ₹114.50 on 16.10.2026).",
-        "effectiveDate": "2026-11-02",
+        "source": "Bhagyanagar Gas Limited, the city gas distributor for Hyderabad, price tag (bglgas.com/price-tag): CNG Hyderabad ₹116.50 per kg, inclusive of taxes, effective 16.11.2026. Up from ₹115.00 (from 02.11.2026).",
+        "effectiveDate": "2026-11-16",
         "status": "verified",
-        "checkedDate": "2026-11-02"
+        "checkedDate": "2026-12-08"
       }
     },
     {
@@ -235,15 +236,16 @@
         "unit": "₹/L",
         "source": "Chennai retail price on 28 Oct 2026: ₹107.76 a litre in the Goodreturns city page, 28 Oct 2026 (goodreturns.in/petrol-price-in-chennai.html) and HDFC Sky's 28 Oct 2026 city-wise report (hdfcsky.com). Indian Oil publishes city prices only by SMS and its app. Changes daily at 6 am; check at your pump.",
         "effectiveDate": "2026-10-28",
-        "status": "verified"
+        "status": "verified",
+        "checkedDate": "2026-12-08"
       },
       "cng": {
-        "value": 99.5,
+        "value": 101.5,
         "unit": "₹/kg",
-        "source": "Torrent Gas, the city gas distributor for Chennai, CNG price in its own savings calculator (connect.torrentgas.com/SavingCalCNG, Tamil Nadu > Chennai): ₹99.50 per kg, price date 07.10.2026, as served by its price data on 12 Nov 2026.",
-        "effectiveDate": "2026-10-07",
+        "source": "Torrent Gas, the city gas distributor for Chennai, CNG price in its own savings calculator (connect.torrentgas.com/SavingCalCNG, Tamil Nadu > Chennai): ₹101.50 per kg, price date 29.11.2026, as served on 8 Dec 2026. Up from ₹99.50 (from 07.10.2026).",
+        "effectiveDate": "2026-11-29",
         "status": "verified",
-        "checkedDate": "2026-11-12"
+        "checkedDate": "2026-12-08"
       }
     },
     {
@@ -255,15 +257,15 @@
         "source": "Kolkata retail price on 2 Nov 2026: ₹113.51 a litre in Goodreturns (goodreturns.in/petrol-price-in-kolkata.html) and Punjab Kesari and Asianet Newsable city-wise reports of 2 Nov 2026. Indian Oil publishes city prices only by SMS and its app. Changes daily at 6 am; check at your pump.",
         "effectiveDate": "2026-11-02",
         "status": "verified",
-        "checkedDate": "2026-11-02"
+        "checkedDate": "2026-12-08"
       },
       "cng": {
-        "value": 103,
+        "value": 105,
         "unit": "₹/kg",
-        "source": "Bengal Gas Company Limited, the city gas distributor for Kolkata, tariff page (bgcl.co.in/TariffRate.html): all CNG stations ₹103.00 per kg w.e.f. 06:00 hrs, 16 Aug 2026. Some price sites still show ₹93.50. Re-checked on 2 Nov 2026: unchanged.",
-        "effectiveDate": "2026-08-16",
+        "source": "Bengal Gas Company Limited, the city gas distributor for Kolkata, tariff page (bgcl.co.in/TariffRate.html): all CNG stations Rs. 105.00 per kg, w.e.f. 06:00 hrs, 1 December 2026. Up from ₹103.00 (from 16 Aug 2026).",
+        "effectiveDate": "2026-12-01",
         "status": "verified",
-        "checkedDate": "2026-11-02"
+        "checkedDate": "2026-12-08"
       }
     },
     {
@@ -275,15 +277,15 @@
         "source": "Ahmedabad retail price on 2 Nov 2026: ₹102.15 a litre in Goodreturns (goodreturns.in/petrol-price-in-ahmedabad.html) and CarDekho's India page (2 Nov 2026). Indian Oil publishes city prices only by SMS and its app. Changes daily at 6 am; check at your pump.",
         "effectiveDate": "2026-11-02",
         "status": "verified",
-        "checkedDate": "2026-11-02"
+        "checkedDate": "2026-12-08"
       },
       "cng": {
-        "value": 98.47,
+        "value": 100.77,
         "unit": "₹/kg",
-        "source": "Adani Total Gas, the city gas distributor for Ahmedabad, CNG page (adanigas.com/cng): Ahmedabad ₹98.47 per kg, inclusive of all taxes, w.e.f. 23/10/2026 (raised by ₹4.45, DeshGujarat, 23 Oct 2026). Re-checked on 2 Nov 2026: unchanged.",
-        "effectiveDate": "2026-10-23",
+        "source": "Adani Total Gas, the city gas distributor for Ahmedabad, CNG page (adanigas.com/cng, CNG gas prices, Ahmedabad): Rs. 100.77 per kg, inclusive of all taxes, w.e.f. 05/11/2026. Up from ₹98.47 (from 23 Oct 2026).",
+        "effectiveDate": "2026-11-05",
         "status": "verified",
-        "checkedDate": "2026-11-02"
+        "checkedDate": "2026-12-08"
       }
     }
   ]

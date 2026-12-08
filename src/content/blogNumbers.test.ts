@@ -42,8 +42,8 @@ describe('posts: CNG payback, break-even, Lucknow update', () => {
 
   it('uses the prices the posts quote', () => {
     expect(lucknow).toEqual({ petrol: 101.86, cng: 107 });
-    // CNG is still the distributor's price; petrol has moved since, so the guides keep their date.
-    expect(verifiedFuelPrices('lucknow')!.cng).toBe(GUIDE_CNG_PRICES.cng);
+    // Both prices have moved since (CNG ₹110 from 22 Nov 2026); the guides keep their dates.
+    expect(verifiedFuelPrices('lucknow')!.cng).not.toBe(GUIDE_CNG_PRICES.cng);
     expect(r.costPerKm.base).toBeCloseTo(5.66, 2);
     expect(r.costPerKm.alternative).toBeCloseTo(4.12, 2);
     expect(r.firstMonthSaving).toBeCloseTo(2778, 0);

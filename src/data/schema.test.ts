@@ -71,7 +71,7 @@ describe('fuelPrices.json', () => {
   });
 
   it('returns verified Lucknow prices', () => {
-    expect(verifiedFuelPrices('lucknow')).toEqual({ petrol: 101.89, cng: 107 });
+    expect(verifiedFuelPrices('lucknow')).toEqual({ petrol: 102.23, cng: 110 });
   });
 
   it('returns null for unverified or unknown cities', () => {
